@@ -1,0 +1,7 @@
+{
+  "name": "@vercel/edge-forwarder",
+  "version": "1.0.0",
+  "description": "Lightweight edge runtime forwarder for Vercel deployments",
+  "private": true,
+  "license": "MIT"
+}
